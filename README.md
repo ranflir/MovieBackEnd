@@ -105,3 +105,4 @@ backend/
 | `npm run prisma:studio`   | Prisma Studio 실행     |
 | `npm run format`          | 코드 포맷팅            |
 | `npm run lint`            | ESLint 검사            |
+# MovieBackEnd
